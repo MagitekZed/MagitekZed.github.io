@@ -276,6 +276,16 @@ window.PORTFOLIO = {
       summary: "An idle game about entropy and loss that grows from one solar system out to the cosmic web, played in short check-ins over weeks. In development and not deployed yet.",
     },
     {
+      title: "Refract",
+      repo: "refract",
+      private: true,
+      status: "dev",
+      category: "viz",
+      updated: "2026-11-22",
+      tags: ["webgpu", "music analysis", "lighting"],
+      summary: "A laser light show composed from the music. Refract transcribes a song into a map of its drums, notes, harmony and sections, then plans a show from that map for a virtual stage of 96 moving lights and 25 lasers in haze, rendered on WebGPU. The from-scratch successor to Prism. In development and not deployed yet.",
+    },
+    {
       title: "Prism",
       repo: "prism-player",
       private: true,
