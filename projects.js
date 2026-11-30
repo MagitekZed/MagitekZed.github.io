@@ -64,9 +64,9 @@ window.PORTFOLIO = {
     },
     {
       title: "Orbital Grid",
-      repo: "orbital-grid",
+      repo: "Orbital-Grid",
       featured: true,
-      image: "img/orbital-grid.webp",
+      image: "img/Orbital-Grid.webp",
       category: "viz",
       updated: "2026-11-30",
       tags: ["three.js", "orbital mechanics", "webgl"],
