@@ -63,6 +63,16 @@ window.PORTFOLIO = {
       summary: "Wikipedia as a 3D starfield. Every article is a star, and its most related links orbit it as rays you can fly along. Zoom out to see your whole trail drawn as a constellation, or ask for the shortest link path between any two articles and watch the camera fly the route.",
     },
     {
+      title: "Orbital Grid",
+      repo: "Orbital-Grid",
+      featured: true,
+      image: "img/Orbital-Grid.webp",
+      category: "viz",
+      updated: "2026-11-30",
+      tags: ["three.js", "orbital mechanics", "webgl"],
+      summary: "Every publicly tracked object in Earth orbit, about 33,000 satellites, rocket bodies and pieces of debris, moving on one 3D globe in real time or up to an hour per second. Filter by group, height or launch year, follow a satellite's ground track, or pick a piece of debris to light up everything from the same launch, like the 1,992 fragments of Fengyun-1C.",
+    },
+    {
       title: "Lag Lens",
       repo: "lag-lens",
       featured: true,
