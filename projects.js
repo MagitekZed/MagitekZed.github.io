@@ -276,6 +276,14 @@ window.PORTFOLIO = {
       summary: "An idle game about entropy and loss that grows from one solar system out to the cosmic web, played in short check-ins over weeks. In development and not deployed yet.",
     },
     {
+      title: "Orbital Grid",
+      repo: "Orbital-Grid",
+      category: "viz",
+      updated: "2026-11-30",
+      tags: ["three.js", "satellites", "3d"],
+      summary: "Every publicly tracked object in Earth orbit, about 33,000 satellites, rocket bodies and pieces of debris, on one 3D globe styled like a night-city tracking console. Positions are computed on the GPU from published orbital elements, so you can play time forward or back, filter by owner or orbit, and click any object for its live position and its launch family.",
+    },
+    {
       title: "Refract",
       repo: "refract",
       private: true,
